@@ -1,0 +1,29 @@
+Job Title: Senior DevOps Engineer
+Company: CloudScale Solutions
+Location: Delhi, India (Remote)
+
+About the Role:
+We are looking for a DevOps Engineer to manage our cloud infrastructure
+and build CI/CD pipelines for a platform with 50 million users.
+
+Responsibilities:
+- Design and manage cloud infrastructure on AWS and Azure
+- Build and maintain CI/CD pipelines using Jenkins and GitHub Actions
+- Manage container orchestration with Kubernetes
+- Write Infrastructure as Code using Terraform
+- Monitor systems using Prometheus and Grafana
+- Ensure 99.99% uptime SLA for production systems
+
+Required Qualifications:
+- 5+ years of DevOps or SRE experience
+- Strong expertise in AWS or Azure cloud services
+- Hands-on experience with Kubernetes and Docker
+- Proficiency in Terraform for infrastructure automation
+- Strong Linux administration and scripting skills in Python or Bash
+
+Preferred Qualifications:
+- Experience with service mesh technologies like Istio
+- Knowledge of security best practices and compliance
+- Experience with multi-cloud environments
+
+Compensation: 22-38 LPA

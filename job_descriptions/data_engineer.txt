@@ -1,0 +1,28 @@
+Job Title: Data Engineer
+Company: FinAnalytics Inc
+Location: Mumbai, India (Remote)
+
+About the Role:
+We are hiring a Data Engineer to build and maintain our data infrastructure.
+You will work on large-scale data pipelines that power our analytics platform.
+
+Responsibilities:
+- Design and maintain ETL pipelines using Apache Spark and Airflow
+- Build data warehouses on AWS Redshift or GCP BigQuery
+- Ensure data quality, reliability, and performance at scale
+- Work with Kafka for real-time data streaming
+- Collaborate with analysts and scientists to provide clean datasets
+
+Required Qualifications:
+- 3+ years of experience as a data engineer
+- Strong skills in Python and SQL
+- Hands-on experience with Spark, Airflow, and Kafka
+- Experience with cloud data platforms AWS or GCP
+- Knowledge of data modeling and warehouse design
+
+Preferred Qualifications:
+- Experience with dbt for data transformation
+- Familiarity with Delta Lake or Apache Iceberg
+- Knowledge of streaming architectures
+
+Compensation: 20-35 LPA

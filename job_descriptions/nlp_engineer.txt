@@ -1,0 +1,28 @@
+Job Title: NLP Engineer
+Company: ConversAI Technologies
+Location: Pune, India (Hybrid)
+
+About the Role:
+We are building next-generation conversational AI products and need
+an NLP Engineer to drive our language model development.
+
+Responsibilities:
+- Build and fine-tune NLP models using BERT, GPT, and Transformer architectures
+- Develop text classification, NER, and question answering systems
+- Work with HuggingFace Transformers library extensively
+- Build RAG pipelines using vector databases
+- Deploy NLP models as APIs using FastAPI
+
+Required Qualifications:
+- 3+ years of NLP engineering experience
+- Strong Python skills with HuggingFace, SpaCy, and NLTK
+- Deep understanding of transformer architectures
+- Experience with BERT, GPT, or similar large language models
+- Knowledge of vector databases and semantic search
+
+Preferred Qualifications:
+- Experience with LangChain and RAG systems
+- Published NLP research or Kaggle NLP experience
+- Knowledge of multilingual models
+
+Compensation: 20-35 LPA

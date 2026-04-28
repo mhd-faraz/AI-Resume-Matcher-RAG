@@ -1,0 +1,28 @@
+Job Title: Senior Backend Developer
+Company: Fintech Startup
+Location: Hyderabad, India (On-site)
+
+About the Role:
+We need a strong backend engineer to build scalable APIs and microservices
+for our fintech platform serving 5 million users.
+
+Responsibilities:
+- Design and build RESTful APIs and microservices
+- Work with PostgreSQL, Redis, and Kafka
+- Ensure high availability and low latency of backend services
+- Write clean, testable, and well-documented code
+- Participate in system design and architecture discussions
+
+Required Qualifications:
+- 4+ years of backend development experience
+- Proficiency in Python with Django or Flask, or Java with Spring Boot
+- Strong knowledge of PostgreSQL, Redis, and message queues
+- Experience with Docker and microservices architecture
+- Understanding of distributed systems and caching strategies
+
+Preferred Qualifications:
+- Experience with Kafka or RabbitMQ
+- Knowledge of system design patterns
+- Experience in fintech or high-traffic applications
+
+Compensation: 18-30 LPA

@@ -1,0 +1,28 @@
+Job Title: Senior Machine Learning Engineer
+Company: TechCorp AI Labs
+Location: Bangalore, India (Hybrid)
+
+About the Role:
+We are looking for a Senior Machine Learning Engineer to join our AI team.
+You will design, build, and deploy machine learning models at scale.
+
+Responsibilities:
+- Build and deploy production-grade ML models using Python and TensorFlow or PyTorch
+- Design data pipelines for model training and inference
+- Collaborate with data scientists to move models from research to production
+- Monitor model performance and implement retraining pipelines
+- Work with cloud platforms especially AWS or GCP
+
+Required Qualifications:
+- 4+ years of experience in machine learning engineering
+- Strong proficiency in Python, TensorFlow, PyTorch, and Scikit-learn
+- Experience with MLOps tools such as MLflow, Kubeflow, or SageMaker
+- Hands-on experience with Docker and Kubernetes
+- Solid understanding of deep learning and NLP concepts
+
+Preferred Qualifications:
+- Experience with transformer models and HuggingFace
+- Knowledge of distributed training frameworks
+- Published research or open source contributions
+
+Compensation: 25-40 LPA
